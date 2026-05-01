@@ -10,7 +10,7 @@ public class SentenceOperation {
         String[] words = sentences.split(" ");
         int count = words.length;
 
-        // we are supposing operation si reverse the string which actually complete the requiement of Question
+        // we are supposing operation is reverse the string which actually complete the requiement of Question
         // Modification of sentences
 
         try{
